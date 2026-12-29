@@ -133,8 +133,20 @@ about: `⚡ Turn any idea into a working, high-performance app
 
   ] as Experience[],
 
-  // Projects
+    // Projects
   projects: [
+    {
+  id: "Kudipoint",
+  title: "Kudipoint — Fintech API & Bill Payment Platform",
+  description: "Built the backend APIs and frontend for a fintech platform providing financial services, bill payment APIs, and AI-powered solutions. Worked across the full stack, developing API endpoints, integrating financial services, and building user-facing interfaces.",
+  tags: ["PHP", "JavaScript", "TypeScript", "REST APIs", "Fintech", "Full-Stack Development", "AI"],
+  image: "/IMG_20261229_123841.jpg",
+  link: {
+    website: "https://kudipoint.ng/",
+    text: "Visit Kudipoint"
+  },
+  featured: true
+},
     {
       id: "SwipeKlin",
       title: "Swipeklin Mobile App — UI Rebuild & Backend Maintenance (CANADA, SASKATCHEWAN, 2026 - Remote) (Available On Playstore, Appstore under review)",
