@@ -136,14 +136,14 @@ about: `⚡ Turn any idea into a working, high-performance app
   // Projects
   projects: [
     {
-      id: "awadoc",
-      title: "Awadoc Mobile App — UI Rebuild (2026 - Remote) (On Playstore & Appstore)",
-      description: "Contracted to build a brand-new UI for the Awadoc app. Translated Figma designs into a pixel-perfect, production-ready React Native frontend.",
+      id: "SwipeKlin",
+      title: "Swipeklin Mobile App — UI Rebuild & Backend Maintenance (CANADA, SASKATCHEWAN, 2026 - Remote) (Available On Playstore, Appstore under review)",
+      description: "Contracted to build a brand-new UI for the SwipeKlin app. Translated Figma designs into a pixel-perfect, production-ready React Native frontend.",
       tags: ["React Native", "TypeScript", "Figma", "UI/UX"],
-      image: "/awadoc.jpeg",
+      image: "/IMG_20261229_123429.jpg",
       link: {
-        website: "https://www.awadoc.com/",
-        text: 'Visit website'
+        website: "https://play.google.com/store/apps/details?id=com.swipeklin.app",
+        text: 'Visit Playstore'
       },
       featured: true
     },
